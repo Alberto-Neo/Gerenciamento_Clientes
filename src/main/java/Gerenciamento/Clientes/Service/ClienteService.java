@@ -20,7 +20,7 @@ public class ClienteService {
         return clienteRepository.findAll();
     }
 
-    public ClienteModel salvar(ClienteModel clienteModel){
+    public ClienteModel criar(ClienteModel clienteModel){
         return clienteRepository.save(clienteModel);
     }
 
